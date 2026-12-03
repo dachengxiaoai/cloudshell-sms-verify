@@ -93,13 +93,6 @@ sequenceDiagram
 **Q4: 需要搭配接码平台吗？**
 任何能接收 Google 短信的号码都可以：实体卡、接码平台均可，插件不限制号段。
 
-## 🧩 与姊妹项目的关系
-
-| 项目 | 定位 |
-|---|---|
-| **本插件（cloudshell-sms-verify）** | 主力：Cloud Shell 原生短信路线，一键完成账号级验证 |
-| [google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper)（原作者：havenicec） | 备手：二维码页 `[3,null,4]` 注入降级（对 Cloud Shell 自身入口的二维码页有效；对第三方授权页无效，本项目实测已验证其边界） |
-
 ## ⚠️ 免责声明
 
 本项目仅供个人学习与自身账号的登录辅助使用。使用第三方短信平台产生的费用与风险由使用者自行承担。请遵守 Google 服务条款，不要将其用于任何滥用场景。
