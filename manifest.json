@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Google Cloud Shell 短信验证直通车",
+  "version": "1.0.0",
+  "description": "一键走 Cloud Shell 原生短信验证路线：自动激活 Cloud Shell → 自动点击 Verify → 自动选择「验证您的电话号码」，全程 iPad Mini 环境。第三方授权流（Antigravity/Gemini）验证完成后全局解锁，Sign in again 即可通过。",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://accounts.google.com/*",
+    "https://console.cloud.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "一键触发 Cloud Shell 短信验证"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://accounts.google.com/*"],
+      "js": ["ua_spoof.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://console.cloud.google.com/*"],
+      "js": ["content_console.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://accounts.google.com/*"],
+      "js": ["content_accounts.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
