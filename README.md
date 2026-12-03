@@ -93,6 +93,10 @@ sequenceDiagram
 **Q4: 需要搭配接码平台吗？**
 任何能接收 Google 短信的号码都可以：实体卡、接码平台均可，插件不限制号段。
 
+## 🙏 致谢
+
+本项目在设计与实现过程中参考了 [havenicec/google-qr-sms-helper](https://github.com/havenicec/google-qr-sms-helper) 项目——其关于 iPad Mini UA 伪装、Cloud Shell 验证入口以及二维码降级边界的探索为本项目提供了重要基础，特此致谢。本插件在其基础上改用 Cloud Shell 原生短信路线，并实现了全流程自动化。
+
 ## ⚠️ 免责声明
 
 本项目仅供个人学习与自身账号的登录辅助使用。使用第三方短信平台产生的费用与风险由使用者自行承担。请遵守 Google 服务条款，不要将其用于任何滥用场景。
